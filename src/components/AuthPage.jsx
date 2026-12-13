@@ -226,7 +226,7 @@ export default function AuthPage() {
                 className="w-full py-2.5 px-4 rounded-lg bg-[#050b4d] hover:bg-[#0c1468] text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2.5 border border-[#0c1468] shadow-sm"
               >
                 <img
-                  src="/thaid-logo.jpg"
+                  src="./thaid-logo.jpg"
                   alt="ThaID"
                   className="w-6 h-6 rounded object-cover shrink-0"
                 />
@@ -519,7 +519,7 @@ export default function AuthPage() {
               <X className="w-5 h-5" />
             </button>
             <img
-              src="/thaid-logo.jpg"
+              src="./thaid-logo.jpg"
               alt="ThaID Logo"
               className="w-14 h-14 rounded-xl object-cover mx-auto mb-3 shadow-sm border border-[#e0e7eb]"
             />
